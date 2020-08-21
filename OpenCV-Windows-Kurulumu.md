@@ -30,6 +30,7 @@ Koddan derleme durumunda avantajlar:
   * C/C++ -> General -> Additional Include Directories -> `$(OPENCV_DIR)\..\..\include`
   * Linker -> General -> Additional Library Directories -> `$(OPENCV_DIR)\lib`
   * Linker -> Input -> Additional Dependencies -> `opencv_world???.lib` veya `lib` klasöründe `opencv_*???.lib` şeklindeki tüm dosyaların isimlerini ekleyin.
+  * **TBB** yüklediyseniz Intel&reg; Threading Building Blocks -> Use Intel&reg; TBB
   * **Debug** için aynı adımları tekrar yapın ancak bu sefer kütüphane dosyaları `opencv_???d.lib` formatında olması gerekiyor.
   * Projenin bulunduğu klasördeki `.vcxproj` dosyasını kaydedip yeni projelerinizde kullanabilirsiniz.
 
@@ -63,6 +64,6 @@ Koddan derleme durumunda avantajlar:
 * Visual Studio ile projeyi açın.
   * **Release** x64 için derlemeyi başlatın. Bu işlem uzun sürecektir.
   * Sonuçta **ALL_BUILD** için `Unable to start program, access is denied.` hatası alıyorsanız dikkate almayın.
-  * ***INSTALL*** için derlemeyi başlatın. Bu derlemeyi ayrıca yapmak gerekiyor.
+  * **INSTALL** için derlemeyi başlatın. Bu derlemeyi ayrıca yapmak gerekiyor.
   * Aynı işlemleri **Debug** x64 için yapabilirsiniz.
 * **OPENCV_DIR** `opencv_build/install/x64/vc??` olacak şekilde ***hazır kurulum ayarları*** *PATH* aşamasından devam edin.

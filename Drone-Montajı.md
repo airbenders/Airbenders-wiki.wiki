@@ -1,3 +1,15 @@
+## Offboard Bağlantısı Kurulumu
+
+https://dev.px4.io/en/companion_computer/pixhawk_companion.html
+
+Bu siteden PX4 sürümünü seçin. 1.8 sürümünde `SYS_COMPANION` değişkenini ayarlamak gerekirken 1.9 sürümünde `MAV_1_CONFIG` parametresini ayarlamak gerekiyor.
+
+Kablolama aşağıdaki şekilde. ***+5V pinini bağlamıyoruz!***
+
+![RPi-Pixhawk Kablolama](https://discuss.ardupilot.org/uploads/default/original/2X/f/f837b6b1116ec02c3490e34035c2f09da5a62936.jpg)
+
+---
+
 ## Preflight Hataları
 
 [PX4 Documentation](https://docs.px4.io/en/flying/pre_flight_checks.html)

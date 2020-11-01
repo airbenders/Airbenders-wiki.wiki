@@ -1,15 +1,15 @@
 **grand_script** gerekli paketlerin ve kurulumların tek seferde ve otomatik olarak tamamlamasını sağlıyor. 
 
-Kurulumu gerçekleştirebilmek için önce Airbenders repository kopyalama işlemini gerçekleştirmeliyiz. 
-* Bunun için önce `$ mkdir ~/GitHub` koduyla bir dosya oluşturuyoruz. 
+Kurulumu gerçekleştirebilmek için önce Airbenders repository kopyalama işlemini gerçekleştirmeliyiz. Release versiyonunu kullanan arkadaşların bunu yapmasına gerek yok. Sudo şifresini düzenleyip `master.sh` çalıştırmak yeterli.
+* Repoyu kopyalamak için önce `$ mkdir ~/GitHub` koduyla bir dosya oluşturuyoruz. 
 
-* Sonra sırayla aşağıdaki komutları çalıştırarak repository'i kopyalıyorsun.
-İkinci komut esnasında github username ve şifrenizi girerek işlem tamamlanıyor.
+* Sonra sırayla aşağıdaki komutları çalıştırarak repository'i indiriyorsun.
+İkinci komut esnasında GitHub kullanıcı adı ve şifresini istiyor.
   * `cd ~/GitHub`
   * `git clone https://github.com/airbenders/Airbenders --depth 1`
 
-* Şimdi Ubuntu versiyonuna (16-18) bağlı olarak grand_script içindeki **pc_ubuntu__#VERSION#_x64** klasöründe **master.secret** adlı dosyadaki `GSCR_SUDO_PASSWORD` değişkeninin yanına sudo şifresini giriyoruz. O dasyada yazdığı gibi ilk iki satırı sildikten sonra kuruluma hazırız.
-  * Kurulumun gidişatı hakkında mailine bildirim almak istiyorsan diğer değişkenleri de girip birkaç ayar yapmak gerekiyor ancak RPi kurulumu aksine PC'de işlemler daha hızlı bittiği için buna gerek yok. Yine de ayarlamak istersen `AIRBENDERS_EMAIL_PASS` ve `NOTIFICATION_TARGET` değişkenlerini girdikten sonra **master_configs.sh** dosyasında `DO_SEND_EMAIL` karşısına 1 yazmak gerekiyor.
+* Şimdi Ubuntu versiyonuna (16-18) bağlı olarak grand_script içindeki **pc_ubuntu__#VERSION#_x64** klasöründe **master.secret** adlı dosyadaki `GSCR_SUDO_PASSWORD` değişkeninin yanına sudo şifresini giriyoruz. O dosyada yazdığı gibi ilk iki satırı sildikten sonra kuruluma hazırız.
+  * Kurulumun gidişatı hakkında mailine bildirim almak istiyorsan diğer değişkenleri de girip birkaç ayar yapmak gerekiyor. Ancak RPi kurulumu aksine PC'de işlemler daha hızlı bittiği için buna gerek yok. Yine de ayarlamak istersen `AIRBENDERS_EMAIL_PASS` ve `NOTIFICATION_TARGET` değişkenlerini girdikten sonra **master_configs.sh** dosyasında `DO_SEND_EMAIL` karşısına 1 yazmak gerekiyor.
   * `AIRBENDERS_GITHUB_REPO_*` değişkenlerini girmemize gerek yok çünkü zaten repoyu `~/GitHub/Airbenders` klasörüne indirdik.
 
 * Son olarak `./master.sh` diyerek kurulumu tamamlıyoruz. Hata alırsan logları bize atarsın, böylelikle paketteki hataları düzeltmiş oluruz.

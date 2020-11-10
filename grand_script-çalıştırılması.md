@@ -3,7 +3,11 @@
 Release versiyonu kullanan arkadaşların sudo şifresini düzenleyip `master.sh` çalıştırması yeterli.
 ---
 
-**master.secret** dosyasındaki `GSCR_SUDO_PASSWORD` değişkenine sudo şifresini girip üstteki iki satırı orada yazdığı gibi yoruma çevir (başına # ekleyerek) veya sil.
+**.tar.gz** formatındaki sıkıştırılmış dosyayı açmak için terminalden şu komutu çalıştırabilirsin:
+
+    tar -xvzf grand_scri[tab yaparsan tamamlar]
+
+**master.secret** dosyasındaki `GSCR_SUDO_PASSWORD` değişkenine sudo şifresini girip hemen üstündeki iki satırı orada yazdığı gibi yoruma çevir (başına # ekleyerek) veya sil.
 
 ```
 cd grand_script/pc_ubuntu_20.04_x64/

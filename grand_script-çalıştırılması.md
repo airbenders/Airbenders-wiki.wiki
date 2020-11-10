@@ -1,6 +1,19 @@
 **grand_script** gerekli paketlerin ve kurulumların tek seferde ve otomatik olarak tamamlamasını sağlıyor. 
 
-Kurulumu gerçekleştirebilmek için önce Airbenders repository kopyalama işlemini gerçekleştirmeliyiz. Release versiyonunu kullanan arkadaşların bunu yapmasına gerek yok. Sudo şifresini düzenleyip `master.sh` çalıştırmak yeterli.
+Release versiyonu kullanan arkadaşların sudo şifresini düzenleyip `master.sh` çalıştırması yeterli.
+---
+
+**master.secret** dosyasındaki `GSCR_SUDO_PASSWORD` değişkenine sudo şifresini girip üstteki iki satırı orada yazdığı gibi yoruma çevir (başına # ekleyerek) veya sil.
+
+```
+cd grand_script/pc_ubuntu_20.04_x64/
+./master.sh
+```
+
+---
+
+Kurulumu gerçekleştirebilmek için önce Airbenders repository kopyalama işlemini gerçekleştirmeliyiz.
+
 * Repoyu kopyalamak için önce `$ mkdir ~/GitHub` koduyla bir dosya oluşturuyoruz. 
 
 * Sonra sırayla aşağıdaki komutları çalıştırarak repository'i indiriyorsun.

@@ -1,5 +1,13 @@
 # WINDOWS YANINDA UBUNTU KURULUMU
 
+### Notlar:
+
+* Kurulum dili olarak İngilizce seçmeniz önerilir.
+  * Bir hata ile karşılaştığınızda internette çözümleri bulmak daha kolay olur.
+  * Diğer türlü grand_script'in bazı komutlarını elle girmeniz gerekir. `cd ~/İndirilenler`
+
+* Nvidia grafik sürücülerini Ubuntu kurulumu sırasında yapmak yerine sonradan grand_script ile yapabilirsiniz.
+  * Yoksa grand_script CUDA kurulumu sırasında hata veriyor. Çözümü [aptitude ile yüklemek](https://askubuntu.com/questions/598607/package-dependency-problem-while-installing-cuda-on-ubuntu-14-04).
 
 ## UBUNTU İÇİN YER AYRILMASI
 
@@ -122,9 +130,6 @@ Bunları yüklerken bir yandan aşağıdaki adımları yapabilirsiniz.
 
 ---
 
-**Not:** Bu aşamayı grand_script otomatik olarak yapıyor.
--
-
 ## İLK KURULUM AYARLARI
 
 <br> Sistem Ayarları / Görünüş / Davranış / Çalışma Alanlarını Etkinleştir 
@@ -132,7 +137,10 @@ Bunları yüklerken bir yandan aşağıdaki adımları yapabilirsiniz.
 <br> Sistem Ayarları / Parlaklık ve Kilit / Kilitle KAPALI
 <br> Sistem Ayarları / Parlaklık ve Kilit / Uykudan uyanırken parola sorsun X
 <br> Sistem Ayarları / Yazılım ve Güncelleştirmeler / main, universe, restricted, multiverse
-<br>  https://help.ubuntu.com/community/UsingTheTerminal
+
+**Not:** Bu aşamayı grand_script otomatik olarak yapıyor.
+
+  https://help.ubuntu.com/community/UsingTheTerminal
 
     $ gedit ~/.inputrc
 

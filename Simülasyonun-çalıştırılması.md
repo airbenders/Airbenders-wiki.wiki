@@ -43,7 +43,7 @@ Eğer GUI gelmesini istemiyorsan (dronun gözükmesini) daha az CPU kullanımı 
 Drone yerine farklı türde araçları yüklemek de mümkün
 Mesela `$ make px4_sitl gazebo_plane`
 
-Tüm liste şu şekilde:
+Tüm liste şu şekilde: [Gazebo Simulation](https://dev.px4.io/master/en/simulation/gazebo.html#running-the-simulation)
 
 <details>
   <summary>

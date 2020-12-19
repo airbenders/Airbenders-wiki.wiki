@@ -48,25 +48,37 @@ Tüm liste şu şekilde:
 <details>
   <summary>
 
-    $ make px4_sitl list_vmd_make_targets | grep gazebo
+    $ make px4_sitl list_vmd_make_targets | tr ',' '\n' | grep gazebo | grep -v grind | grep -v _ddd | grep -v _lldb | grep -v _gdb | grep -v _ide | grep -v __
 
   </summary>
 
+    gazebo
+    gazebo_shell
     gazebo_if750a
     gazebo_iris
+    gazebo_iris_dual_gps
     gazebo_iris_opt_flow
+    gazebo_iris_opt_flow_mockup
     gazebo_iris_vision
     gazebo_iris_rplidar
     gazebo_iris_irlock
     gazebo_iris_obs_avoid
+    gazebo_iris_rtps
+    gazebo_px4vision
     gazebo_solo
     gazebo_typhoon_h480
     gazebo_plane
+    gazebo_plane_cam
+    gazebo_plane_catapult
+    gazebo_plane_lidar
     gazebo_standard_vtol
     gazebo_tailsitter
     gazebo_tiltrotor
-    gazebo_hippocampus
     gazebo_rover
+    gazebo_r1_rover
+    gazebo_boat
+    gazebo_cloudship
+    gazebo_uuv_hippocampus
 
 </details>
 

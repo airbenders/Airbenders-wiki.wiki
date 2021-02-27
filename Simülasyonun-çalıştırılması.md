@@ -4,6 +4,7 @@ Simülasyon açmak için yapman gereken adımlar:
 - Gazebo'yu çalıştır (`make px4_sitl`)
 - offboard launch çalıştır (`roslaunch`)
 - Node'u çalıştır (`rosrun`)
+- Drone'u otonom moda al ve arm la.(command) 
 
 ---
 
@@ -135,3 +136,8 @@ Diyelim ki HEADLESS=1 diyerek simülasyon açtın ve dronun konumunu öğrenmek 
 2. `$ rostopic echo /mavros/local_position/pose`
 
 Daha fazla bilgi almak için README dosyalarına başvurabilirsin
+## Drone'u otonom moda alıp armlamak için 
+ px4_sitl çağırdığın terminalde şunları yaz
+commander mode offboard
+commander arm
+Sonrasında drone 10 metre yukarı çıkacaktır. 

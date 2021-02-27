@@ -138,6 +138,8 @@ Diyelim ki HEADLESS=1 diyerek simülasyon açtın ve dronun konumunu öğrenmek 
 Daha fazla bilgi almak için README dosyalarına başvurabilirsin
 ## Drone'u otonom moda alıp armlamak için 
  px4_sitl çağırdığın terminalde şunları yaz
+
 commander mode offboard
 commander arm
+
 Sonrasında drone 10 metre yukarı çıkacaktır. 

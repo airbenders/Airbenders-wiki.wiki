@@ -4,7 +4,7 @@ Simülasyon açmak için yapman gereken adımlar:
 - Gazebo'yu çalıştır (`make px4_sitl`)
 - offboard launch çalıştır (`roslaunch`)
 - Node'u çalıştır (`rosrun`)
-- Drone'u otonom moda al ve arm la.(commander) 
+- Drone'u otonom moda al ve arm la.(`commander`) 
 
 ---
 

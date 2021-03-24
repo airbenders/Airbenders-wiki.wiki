@@ -10,6 +10,9 @@
   - **`QT_QPA_PLATFORM_PLUGIN_PATH`**: `%Qt5_DIR%\plugins\platforms`
   - **`QML2_IMPORT_PATH`**: `%Qt5_DIR%\qml`
   - Add `%Qt5_DIR%\bin` to **`PATH`**.
+- Install OpenSSL to fix map downloads at runtime.
+  - Download [Win64 OpenSSL v1.1.1j MSI](https://slproweb.com/products/Win32OpenSSL.html). (~63 MB)
+  - Check **Copy OpenSSL DLLs to: The Windows system directory** checkbox as suggested [here](https://stackoverflow.com/a/58666716/12447766).
 - Verify that you can build and run a QT application successfully.
   ```
   mkdir build

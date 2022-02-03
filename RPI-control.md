@@ -6,6 +6,7 @@ Drone üzerinde çalışan ROS node'ları ile iletişime geçmek için rpi'ya ss
 
   * ```$ ssh ubuntu@ubiquityrobot.local -X    # -X bayrağı ile monitöre görüntü aktarabilirsiniz. -X bayrağı ile bağlandığınızda dronenun görüntüleri aktarabileceği bir monitör olduğundan emin olun.```
 
+* `rostopic echo -n1 /diagnostics | tee /tmp/diag.yml` komutu ile FCU bağlantısının kurulup kurulamadığını kontrol edebilirsin.
 
 Veya SSH kullanmadan ROS'a bağlanmak için `$ ifconfig` komutu ile IP adresinizi öğrenin. Ardından:
 

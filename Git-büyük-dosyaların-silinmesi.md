@@ -1,3 +1,7 @@
+**Not:** Aşağıda anlatılan yöntem `git filter-branch` kullanmaktadır. An itibariyle kesinlikle [`git-filter-repo`](https://github.com/newren/git-filter-repo) kullanmayı öneririm. Eski yöntemi kıyaslamak isterseniz okumaya devam edebilirsiniz.
+
+---
+
 Repoda fazla yer kaplayan ikili dosyaları silmek indirme boyutunu küçültmüyor.
 Bunun için bu dosyaları geçmişten de temizlemek gerekiyor.
 
